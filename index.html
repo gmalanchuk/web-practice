@@ -2,18 +2,20 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Книгарня Редбулл</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-    <a href="#">Книгарня Редбулл</a>
-    <nav>
-        <ul>
+
+<header class="site-header">
+    <a class="site-logo" href="#">Книгарня Редбулл</a>
+    <nav class="main-nav">
+        <ul class="nav-list">
             <li>
-                <details>
+                <details class="catalog">
                     <summary>Каталог</summary>
-                    <ul>
+                    <ul class="catalog-menu">
                         <li>
                             <a href="#">Детективи</a>
                             <ul>
@@ -40,83 +42,84 @@
                     </ul>
                 </details>
             </li>
-            <li><a href="#">Головна</a></li>
-            <li><a href="#">Контакти</a></li>
+            <li><a class="nav-link" href="#">Головна</a></li>
+            <li><a class="nav-link" href="#">Контакти</a></li>
         </ul>
     </nav>
 </header>
 
-<main>
-    <h1>Книгарня Редбулл</h1>
 
-    <section>
-        <div>
+<main class="page-content">
+<!--    <h1 class="page-title">Книгарня Редбулл</h1>-->
+
+    <section class="book-section">
+        <div class="book-section-header">
             <h2>Вас може зацікавити</h2>
-            <a href="#">Дивитися все</a>
+            <a class="section-link" href="#">Дивитися все</a>
         </div>
 
-        <ul>
+        <ul class="book-list">
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Двір розколотої гармонії">
+                <article class="book-card">
+                    <img src="images/dvir_rozkolotoi_garmonii.jpg" alt="Обкладинка книги Двір розколотої гармонії">
                     <h3>Двір розколотої гармонії</h3>
-                    <p>Сара Дж. Маас</p>
-                    <p>299 грн</p>
+                    <p class="book-author">Сара Дж. Маас</p>
+                    <p class="book-price">299 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Очевидиця">
+                <article class="book-card">
+                    <img src="images/04k.jpg" alt="Обкладинка книги Очевидиця">
                     <h3>Очевидиця</h3>
-                    <p>Наомі Вільямс</p>
-                    <p>480 грн</p>
+                    <p class="book-author">Наомі Вільямс</p>
+                    <p class="book-price">480 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Вчоріч">
+                <article class="book-card">
+                    <img src="images/vchora.jpg" alt="Обкладинка книги Вчоріч">
                     <h3>Вчоріч</h3>
-                    <p>Каро Клер Берк</p>
-                    <p>449 грн</p>
+                    <p class="book-author">Каро Клер Берк</p>
+                    <p class="book-price">449 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
         </ul>
     </section>
 
-    <section>
-        <div>
+    <section class="book-section">
+        <div class="book-section-header">
             <h2>Топ продажів</h2>
-            <a href="#">Дивитися все</a>
+            <a class="section-link" href="#">Дивитися все</a>
         </div>
 
-        <ul>
+        <ul class="book-list">
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Двір розколотої гармонії">
+                <article class="book-card">
+                    <img src="images/dvir_rozkolotoi_garmonii.jpg" alt="Обкладинка книги Двір розколотої гармонії">
                     <h3>Двір розколотої гармонії</h3>
-                    <p>Сара Дж. Маас</p>
-                    <p>299 грн</p>
+                    <p class="book-author">Сара Дж. Маас</p>
+                    <p class="book-price">299 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Очевидиця">
+                <article class="book-card">
+                    <img src="images/04k.jpg" alt="Обкладинка книги Очевидиця">
                     <h3>Очевидиця</h3>
-                    <p>Наомі Вільямс</p>
-                    <p>480 грн</p>
+                    <p class="book-author">Наомі Вільямс</p>
+                    <p class="book-price">480 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
             <li>
-                <article>
-                    <img src="#" alt="Обкладинка книги Вчоріч">
+                <article class="book-card">
+                    <img src="images/vchora.jpg" alt="Обкладинка книги Вчоріч">
                     <h3>Вчоріч</h3>
-                    <p>Каро Клер Берк</p>
-                    <p>449 грн</p>
+                    <p class="book-author">Каро Клер Берк</p>
+                    <p class="book-price">449 грн</p>
                     <button type="button">Купити книгу</button>
                 </article>
             </li>
@@ -124,15 +127,13 @@
     </section>
 
 
-    <aside>
+    <aside class="about">
         <h2>Про книгарню, швидкі контакти</h2>
-
         <p>Редбулл - книгарня з великою колекцією книг різних жанрів</p>
-
         <h3>Контакти</h3>
 
         <address>
-            <ul>
+            <ul class="contact-list">
                 <li>Телефон - +38000000000</li>
                 <li>
                     Електронна пошта - <a href="mailto:redbull@gmail.com">redbull@gmail.com</a>
@@ -144,7 +145,7 @@
 
 </main>
 
-<footer>
+<footer class="site-footer">
     <h2>Контакти</h2>
     <address>
         <a href="mailto:redbull@gmail.com">redbull@gmail.com</a>
