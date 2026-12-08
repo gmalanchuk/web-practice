@@ -10,40 +10,39 @@
 <body>
 <main>
     <h1 id="requestTitle">Запит на послугу</h1>
-    <form method="post" aria-labelledby="requestTitle">
+    <form id="requestForm" method="post" aria-labelledby="requestTitle">
         <p>
             <label for="firstName">Ім'я</label>
-            <input type="text" id="firstName" name="firstName" placeholder="Введіть ім'я" autocomplete="given-name" required>
+            <input  id="firstName" type="text" name="firstName" placeholder="Введіть ім'я" required>
         </p>
         <p>
             <label for="lastName">Прізвище</label>
-            <input type="text" id="lastName" name="lastName" placeholder="Введіть прізвище" autocomplete="family-name" required>
+            <input id="lastName" type="text"  name="lastName" placeholder="Введіть прізвище" required>
         </p>
         <p>
             <label for="email">Електронна пошта</label>
-            <input type="email" id="email" name="email" placeholder="example@mail.com" autocomplete="email" required>
+            <input id="email" type="email"  name="email" placeholder="Введіть email" required>
         </p>
         <p>
             <label for="phone">Номер телефону</label>
-            <input type="tel" id="phone" name="phone" placeholder="+380 67 123 45 67" autocomplete="tel" required>
+            <input id="phone" type="tel"  name="phone" placeholder="Введіть номер телефону" required>
         </p>
         <p>
-            <label for="service">Категорія питання</label>
+            <label for="service">Послуга</label>
             <select id="service" name="service" required>
-                <option value="" disabled selected>Оберіть категорію питання</option>
-                <option value="consultation">Консультація щодо книг</option>
-                <option value="order">Оформлення замовлення</option>
-                <option value="delivery">Доставка та оплата</option>
+                <option value="" disabled selected>Виберіть послугу</option>
+                <option value="consultation">Консультація</option>
                 <option value="return">Повернення товару</option>
-                <option value="other">Інше питання</option>
+                <option value="other">Інше</option>
             </select>
         </p>
         <p>
-            <label for="message">Зміст запиту</label>
-            <textarea id="message" name="message" rows="6" placeholder="Опишіть ваш запит" required></textarea>
+            <label for="message">Опис запиту</label>
+            <textarea id="message" name="message" placeholder="Введіть ваш запит" required></textarea>
         </p>
         <button type="submit">Надіслати запит</button>
-        <button type="reset">Очистити форму</button>
+<!--        <button type="reset">Очистити форму</button>-->
+        <button id="clearButton" type="button">Очистити форму</button>
     </form>
 </main>
 

@@ -254,6 +254,21 @@ address {
   font-size: 14px;
 }
 
+
+#requestForm .is-focused {
+    outline: none;
+    border-color: #3498db;
+}
+
+
+#requestForm button.is-hovered {
+    background-color: #3498db;
+    color: #fff;
+}
+
+
+
+
 @media (max-width: 900px) {
   .site-header {
     gap: 16px 24px;

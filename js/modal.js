@@ -1,7 +1,87 @@
-console.log('loh'
+const form = document.getElementById("requestForm");
 
-const button = document.querySelector(&quot;#clearButton&quot;);
-// Викликаємо функцію після натискання кнопки
-button.addEventListener(&quot;click&quot;, () =&gt; {
-console.log(&quot;Кнопку натиснуто&quot;);
-});)
+
+const clearButton = document.getElementById("clearButton");
+clearButton.addEventListener("click", () => {
+    console.log("Виконується очищення форми");
+    // console.log(form.firstName.value);
+    form.reset();
+    // console.log(form.firstName.value ? form.firstName.value : "пусто");
+});
+
+
+function validateForm() {
+    const firstName = document.getElementById("firstName");
+    const lastName = document.getElementById("lastName");
+    const email = document.getElementById("email");
+    const phone = document.getElementById("phone");
+    const service = document.getElementById("service");
+    const message = document.getElementById("message");
+
+    if (!firstName.value) {
+        alert("Введіть ім'я");
+        return false;
+    }
+
+    if (!lastName.value) {
+        alert("введіть прізвище");
+        return false;
+    }
+
+    if (!email.value.includes("@")) {
+        alert("Введіть електронну пошту");
+        return false;
+    }
+
+    const phonePattern = /^\+380\d{9}$/;
+    if (!phonePattern.test(phone.value)) {
+        alert("Введіть телефон у форматі +380000000000");
+        return false;
+    }
+
+    if (!service.value) {
+        alert("Виберіть категорію");
+        return false;
+    }
+
+    if (!message.value) {
+        alert("Введіть текст запиту");
+        return false;
+    }
+    return true;
+}
+form.noValidate = true;
+
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (validateForm()) {
+        alert(
+            "Запит наділсано"
+        );
+    }
+});
+
+
+const formFields = form.querySelectorAll("input, select, textarea");
+formFields.forEach((field) => {
+    field.addEventListener("focus", () => {
+        field.classList.add("is-focused");
+    });
+
+    field.addEventListener("blur", () => {
+        field.classList.remove("is-focused");
+    });
+});
+
+const buttons = form.querySelectorAll("button");
+buttons.forEach((button) => {
+    button.addEventListener("mouseenter", () => {
+        button.classList.add("is-hovered");
+    });
+
+    button.addEventListener("mouseleave", () => {
+        button.classList.remove("is-hovered");
+    });
+});
