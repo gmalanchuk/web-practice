@@ -77,25 +77,45 @@ a {
   position: relative;
 }
 
-.catalog summary {
+#menuButton {
   padding: 11px 22px;
   background: white;
   color: #282830;
   border-radius: 6px;
   font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#menuButton:hover {
+  background-color: #f0dce5;
 }
 
 .catalog-menu {
   position: absolute;
-  right: 0;
-  width: 290px;
+  top: 100%;
+  left: 0;
+  z-index: 100;
+  width: 250px;
   margin: 10px 0 0;
-  padding: 20px 20px 20px 36px;
+  padding: 8px;
+  list-style: none;
   color: #282830;
   background: white;
   border: 1px solid #e8e8ed;
   border-radius: 8px;
-  box-shadow: 0 6px 20px rgba(34, 34, 48, 0.07);
+  box-shadow: 0 6px 20px rgba(34, 34, 48, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+.catalog-menu.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
 }
 
 .catalog-menu ul {
@@ -104,7 +124,16 @@ a {
 }
 
 .catalog-menu a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 5px;
   color: #282830;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.catalog-menu a:hover {
+  background-color: #ec2680;
+  color: white;
 }
 
 .catalog-menu li + li {
@@ -380,15 +409,12 @@ address {
     gap: 12px 20px;
   }
 
-  .catalog summary {
+  #menuButton {
     padding: 10px 16px;
   }
 
   .catalog-menu {
-    position: static;
-    width: 100%;
-    padding: 16px 16px 16px 30px;
-    box-shadow: none;
+    width: min(250px, calc(100vw - 48px));
   }
 
   .page-content {

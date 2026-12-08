@@ -37,3 +37,25 @@ openModalButton.addEventListener("click", () => {
         }
     });
 });
+
+
+const menu = document.getElementById("catalogMenu")
+const menuButton = document.getElementById("menuButton");
+
+menuButton.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+
+// event.target елемент на який натиснули
+menu.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+        menu.classList.remove("active");
+    }
+});
+
+const catalog = document.querySelector(".catalog");
+document.addEventListener("click", (event) => {
+    if (!catalog.contains(event.target)) {
+        menu.classList.remove("active");
+    }
+});
