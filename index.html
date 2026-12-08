@@ -138,7 +138,7 @@
                 <li>
                     Електронна пошта - <a href="mailto:redbull@gmail.com">redbull@gmail.com</a>
                 </li>
-                <li>Адреса ул. летнева 22, Харків</li>
+                <li>Адреса вул. летнева 22, Харків</li>
             </ul>
         </address>
     </aside>
@@ -151,6 +151,20 @@
         <a href="mailto:redbull@gmail.com">redbull@gmail.com</a>
     </address>
     <p>© 2026 Книгарня "Редбулл"</p>
+    <button id="openModal" type="button">Замовити консультацію</button>
 </footer>
+
+
+<div id="modal" class="modal is-hidden">
+    <section class="modal-content" aria-modal="true">
+        <button id="closeModal" class="modal-close" type="button">
+            Закрити
+        </button>
+        <h2 id="modalTitle">Запит на послугу</h2>
+        <div id="modalBody" class="modal-body"></div>
+    </section>
+</div>
+<script src="js/modal.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
