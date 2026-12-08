@@ -260,6 +260,14 @@ address {
     border-color: #3498db;
 }
 
+#requestForm p {
+    margin-bottom: 10px;
+}
+
+#requestForm label {
+    display: block;
+    margin-bottom: 3px;
+}
 
 #requestForm button.is-hovered {
     background-color: #3498db;
@@ -270,38 +278,60 @@ address {
 .modal {
     position: fixed;
     inset: 0;
-    z-index: 1000;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: rgb(48 44 44 / 0.6);
+    transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
 .modal.is-hidden {
-    display: none;
+    opacity: 0;
+    visibility: hidden;
 }
 
 .modal-content {
-    width: 100%;
+    width: 600px;
     max-width: 600px;
-    max-height: 90vh;
     overflow-y: auto;
     padding: 24px;
     border-radius: 12px;
-    background-color: white;
+    background-color: #fff;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.modal.is-hidden .modal-content {
+    opacity: 0;
+    transform: translateY(-20px);
 }
 
 .modal-close {
     display: block;
     margin-left: auto;
     margin-bottom: 16px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ec2680;
+    color: #fff;
+    cursor: pointer;
 }
 
-.modal-body {
-    margin-top: 20px;
+.modal-body input,
+.modal-body select,
+.modal-body textarea {
+    width: 100%;
 }
 
+@media (max-width: 600px) {
+    .modal {
+        padding: 10px;
+    }
+
+    .modal-content {
+        padding: 16px;
+    }
+}
 
 
 @media (max-width: 900px) {
