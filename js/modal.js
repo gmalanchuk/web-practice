@@ -19,36 +19,48 @@ function initializeModalForm(form) {
         const service = document.getElementById("service");
         const message = document.getElementById("message");
 
-        if (!firstName.value) {
-            alert("Введіть ім'я");
-            return false;
+        let arr = [firstName, lastName, email, phone, service, message];
+        let errors = []
+        for (let i = 0; i < arr.length; i++) {
+            if (!arr[i].value) {
+                errors.push(`Введіть ${arr[i].previousElementSibling.textContent}`);
+            }
         }
 
-        if (!lastName.value) {
-            alert("введіть прізвище");
-            return false;
+        if (errors) {
+            alert(errors.join("\n"));
         }
 
-        if (!email.value.includes("@")) {
-            alert("Введіть електронну пошту");
-            return false;
-        }
-
-        const phonePattern = /^\+380\d{9}$/;
-        if (!phonePattern.test(phone.value)) {
-            alert("Введіть телефон у форматі +380000000000");
-            return false;
-        }
-
-        if (!service.value) {
-            alert("Виберіть категорію");
-            return false;
-        }
-
-        if (!message.value) {
-            alert("Введіть текст запиту");
-            return false;
-        }
+        // if (!firstName.value) {
+        //     alert("Введіть ім'я");
+        //     return false;
+        // }
+        //
+        // if (!lastName.value) {
+        //     alert("введіть прізвище");
+        //     return false;
+        // }
+        //
+        // if (!email.value.includes("@")) {
+        //     alert("Введіть електронну пошту");
+        //     return false;
+        // }
+        //
+        // const phonePattern = /^\+380\d{9}$/;
+        // if (!phonePattern.test(phone.value)) {
+        //     alert("Введіть телефон у форматі +380000000000");
+        //     return false;
+        // }
+        //
+        // if (!service.value) {
+        //     alert("Виберіть категорію");
+        //     return false;
+        // }
+        //
+        // if (!message.value) {
+        //     alert("Введіть текст запиту");
+        //     return false;
+        // }
         return true;
     }
 
