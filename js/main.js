@@ -59,3 +59,24 @@ document.addEventListener("click", (event) => {
         menu.classList.remove("active");
     }
 });
+
+
+const animatedElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+            }
+            // else {entry.target.classList.remove("active");}
+        });
+    },
+    {
+        threshold: 1
+    }
+);
+
+animatedElements.forEach((element) => {
+    observer.observe(element);
+});

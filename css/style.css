@@ -346,6 +346,47 @@ address {
     cursor: pointer;
 }
 
+
+.advantages {
+    margin-bottom: 28px;
+    padding: 40px 28px;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.advantages-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.advantage-block {
+    flex: 1 1 250px;
+    padding: 24px;
+    border: 1px solid #e8e8ed;
+    border-radius: 8px;
+}
+
+.advantage-block p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.reveal {
+    opacity: 0;
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-down-to-up {
+    transform: translateY(30px);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 .modal-body input,
 .modal-body select,
 .modal-body textarea {
