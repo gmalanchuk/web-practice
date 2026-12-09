@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #282830;
+    background-color: #f5f5f7;
+}
+
+.navbar {
+    background-color: #ec2680;
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: white;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: white;
+    text-decoration: underline;
+}
+
+.btn-primary {
+    --bs-btn-bg: #ec2680;
+    --bs-btn-border-color: #ec2680;
+    --bs-btn-hover-bg: #c71365;
+    --bs-btn-hover-border-color: #c71365;
+    --bs-btn-active-bg: #c71365;
+    --bs-btn-active-border-color: #c71365;
+}

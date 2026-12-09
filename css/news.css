@@ -1,0 +1,23 @@
+.news-card {
+    border: 1px solid #e8e8ed;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.news-card:hover {
+    border-color: #efb4cf;
+    box-shadow: 0 6px 20px rgba(34, 34, 48, 0.07);
+}
+
+.news-card .card-title {
+    font-weight: 700;
+}
+
+.news-card .card-text {
+    color: #65656f;
+}
+
+.news-card .badge {
+    background-color: #ec2680;
+}
