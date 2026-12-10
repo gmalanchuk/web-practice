@@ -2,7 +2,7 @@
     border: 1px solid #e8e8ed;
     border-radius: 8px;
     overflow: hidden;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .news-card:hover {
@@ -20,4 +20,13 @@
 
 .news-card .badge {
     background-color: #ec2680;
+}
+
+.news-card.selected {
+    border-color: #ec2680;
+    box-shadow: 0 0 0 3px #ec2680;
+}
+
+.news-card.is-hovered {
+    transform: translateY(-4px);
 }
