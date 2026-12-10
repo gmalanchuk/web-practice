@@ -327,6 +327,7 @@ address {
     border-radius: 12px;
     background-color: #fff;
     transition: opacity 0.3s ease, transform 0.3s ease;
+    position: relative;
 }
 
 .modal.is-hidden .modal-content {
@@ -335,14 +336,14 @@ address {
 }
 
 .modal-close {
-    display: block;
-    margin-left: auto;
-    margin-bottom: 16px;
-    padding: 8px 16px;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 8px;
     border: none;
-    border-radius: 6px;
-    background-color: #ec2680;
-    color: #fff;
+    background: transparent;
+    color: #65656f;
+    font-size: 33px;
     cursor: pointer;
 }
 
