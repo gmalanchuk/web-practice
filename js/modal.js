@@ -10,7 +10,6 @@ function initializeModalForm(form) {
         // console.log(form.firstName.value ? form.firstName.value : "пусто");
     });
 
-
     function validateForm() {
         const firstName = document.getElementById("firstName");
         const lastName = document.getElementById("lastName");
@@ -19,49 +18,73 @@ function initializeModalForm(form) {
         const service = document.getElementById("service");
         const message = document.getElementById("message");
 
-        let arr = [firstName, lastName, email, phone, service, message];
-        let errors = []
-        for (let i = 0; i < arr.length; i++) {
-            if (!arr[i].value) {
-                errors.push(`Введіть ${arr[i].previousElementSibling.textContent}`);
+        let fields = [firstName, lastName, email, phone, service, message];
+
+        let isValid = true;
+        fields.forEach((field) => {
+            field.parentElement.querySelector(".field-error")?.remove(); // видаляє спан
+            field.classList.remove("is-invalid");
+
+            // console.log(field.value)
+
+            if (!field.value) {
+                let error = document.createElement("span");
+                console.log(error.outerHTML);
+                error.className = "field-error";
+                error.textContent = "Це поле обов’язкове для заповнення";
+
+                field.insertAdjacentElement("afterend", error); // додає спан
+                field.classList.add("is-invalid");
+
+                isValid = false;
             }
-        }
+        });
 
-        if (errors) {
-            alert(errors.join("\n"));
-        }
+        return isValid;
 
-        // if (!firstName.value) {
-        //     alert("Введіть ім'я");
-        //     return false;
+        // let arr = [firstName, lastName, email, phone, service, message];
+        // let errors = []
+        // for (let i = 0; i < arr.length; i++) {
+        //     if (!arr[i].value) {
+        //         errors.push(`Введіть ${arr[i].previousElementSibling.textContent}`);
+        //     }
         // }
         //
-        // if (!lastName.value) {
-        //     alert("введіть прізвище");
-        //     return false;
+        // if (errors) {
+        //     alert(errors.join("\n"));
         // }
         //
-        // if (!email.value.includes("@")) {
-        //     alert("Введіть електронну пошту");
-        //     return false;
-        // }
-        //
-        // const phonePattern = /^\+380\d{9}$/;
-        // if (!phonePattern.test(phone.value)) {
-        //     alert("Введіть телефон у форматі +380000000000");
-        //     return false;
-        // }
-        //
-        // if (!service.value) {
-        //     alert("Виберіть категорію");
-        //     return false;
-        // }
-        //
-        // if (!message.value) {
-        //     alert("Введіть текст запиту");
-        //     return false;
-        // }
-        return true;
+        // // if (!firstName.value) {
+        // //     alert("Введіть ім'я");
+        // //     return false;
+        // // }
+        // //
+        // // if (!lastName.value) {
+        // //     alert("введіть прізвище");
+        // //     return false;
+        // // }
+        // //
+        // // if (!email.value.includes("@")) {
+        // //     alert("Введіть електронну пошту");
+        // //     return false;
+        // // }
+        // //
+        // // const phonePattern = /^\+380\d{9}$/;
+        // // if (!phonePattern.test(phone.value)) {
+        // //     alert("Введіть телефон у форматі +380000000000");
+        // //     return false;
+        // // }
+        // //
+        // // if (!service.value) {
+        // //     alert("Виберіть категорію");
+        // //     return false;
+        // // }
+        // //
+        // // if (!message.value) {
+        // //     alert("Введіть текст запиту");
+        // //     return false;
+        // // }
+        // return true;
     }
 
     form.noValidate = true;
