@@ -283,6 +283,19 @@ address {
   font-size: 14px;
 }
 
+#openModal {
+    padding: 10px 16px;
+    border: 1px solid #ec2680;
+    border-radius: 6px;
+    background: #ec2680;
+    color: #fff;
+    cursor: pointer;
+}
+
+#openModal:hover {
+    background: #c71365;
+    border-color: #c71365;
+}
 
 #requestForm .is-focused {
     outline: none;
