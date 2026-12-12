@@ -12,7 +12,7 @@ $(document).ready(function () {
     // 3
     console.log("Заголовок:", $pageTitle.text());
 
-    $("#notInfoBlock").text("Новий текст");
+    $("#notInfoBlock").text("На цій сторінці публікуються новини книгарні, книжкові добірки та анонси майбутніх подій");
 
     $cards.on("click", function () {
         $cards.not(this).removeClass("selected");
